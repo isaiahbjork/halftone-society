@@ -589,7 +589,7 @@ address { font-style: normal; }
 .draft:last-child span { color: var(--ink); font-weight: 500; }
 @media (max-width: 700px) { .drafts_row { grid-template-columns: repeat(5, 9rem); overflow-x: auto; overscroll-behavior-x: contain; user-select: none; padding-bottom: var(--s-2); } }
 
-/* ---------- Sting players (round 4: authored motion per flagship, src/js/stings) ---------- */
+/* ---------- Sting players (authored motion per flagship, src/js/stings) ---------- */
 .sting { margin: 0; min-width: 0; }
 .sting_screen { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--ink); }
 .sting_canvas { width: 100%; aspect-ratio: 16 / 9; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
@@ -771,7 +771,7 @@ address { font-style: normal; }
 .list-preview canvas.is-active { display: block; }
 .page-wipe { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 400; pointer-events: none; display: none; }
 .page-wipe.is-on { display: block; }
-/* after the final judge: the headline must not swallow clicks on the reel card; no cursor until the mouse moves */
+/* the headline must not swallow clicks on the reel card; no cursor until the mouse moves */
 .hero_line { pointer-events: none; }
 .cursor { opacity: 0; }
 .tp, .tt { display: inline; }

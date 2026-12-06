@@ -56,8 +56,10 @@ npm run dev      # generates the case-study and journal pages, then starts Vite
 npm run build    # writes dist/ with base /halftone-society/
 ```
 
-`tools/deploy.sh` builds the site and publishes `dist/` to the `gh-pages` branch, which GitHub Pages serves.
+`tools/deploy.sh` publishes the build to `gh-pages`.
 
 ## Credits
 
 The project photos are Unsplash images (Unsplash License), printed through the halftone engine. The team portraits are AI-generated and are not real people. Fonts: Clash Display and Switzer (Indian Type Foundry, ITF Free Font License) and Instrument Serif (SIL OFL). The full list is in [CREDITS.md](CREDITS.md).
+
+Designed and built by [Isaiah Bjorklund](https://isaiahbjork.com).

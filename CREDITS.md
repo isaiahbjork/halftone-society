@@ -1,6 +1,6 @@
 # Credits
 
-Project photos are free Unsplash images (Unsplash License), printed through the site's own halftone engine. Team portraits are AI-generated (Google Flow, Nano Banana 2.1, free daily allowance); they are not real people. No paid generation.
+Project photos are free Unsplash images (Unsplash License), printed through the site's own halftone engine. Team portraits are AI-generated (Google Flow, Nano Banana 2.1); they are not real people.
 
 | Asset | Source | License |
 |---|---|---|
