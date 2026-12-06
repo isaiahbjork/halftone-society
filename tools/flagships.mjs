@@ -280,7 +280,7 @@ export function demoFigure(slug) {
     'orbita-fm': { label: 'Órbita FM ident, live', toys: `${toggle('data-toy="guest" data-on="Guest leaves" data-off="Add a guest"', '', 'Add a guest')}${toggle('data-toy="night" data-on="Morning show" data-off="Night show"', '', 'Night show')}` },
     'museo-del-ruido': { label: 'Museo del Ruido rings, live', toys: `${toggle('data-sting-mic', 'Stop microphone', 'Use my microphone')}<span class="sting_hint"><span class="tp">Or move your cursor fast over the rings.</span><span class="tt">Or drag a finger fast across the rings.</span> Nothing is recorded or sent.</span>` },
   }[slug];
-  return stingFigure(slug, { cls: 'is-post', label: o.label, toys: o.toys, caption: `Live demo: the same code that runs the ${o.label.split(',')[0]} case study.` });
+  return stingFigure(slug, { cls: 'is-post', label: o.label, toys: o.toys, caption: `Running live: the same code that runs the ${o.label.split(',')[0]} case study.` });
 }
 
 export const FLAGSHIPS = { 'sonido-norte': sonido, 'la-ultima-cena': cena, 'orbita-fm': orbita, 'museo-del-ruido': ruido };
