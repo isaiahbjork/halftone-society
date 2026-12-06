@@ -4,6 +4,10 @@ The website of a six-person motion and brand studio in Mexico City. Every thumbn
 
 ![Scrolling the home page: the headline, hover-to-play on the work canvas, and the studio portraits turning from dots to photos](docs/scroll.gif)
 
+**Case study (62 s)** · click the frame to play
+
+[![Halftone Society case study video, 62 seconds](docs/case-study-poster.jpg)](https://isaiahbjork.github.io/halftone-society/case-study.mp4)
+
 **Live site:** https://isaiahbjork.github.io/halftone-society/
 
 ## What's inside
