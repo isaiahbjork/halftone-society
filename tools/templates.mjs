@@ -1,5 +1,5 @@
 // HTML renderers for CMS-style lists. In Webflow each of these is a Collection List bound to
-// the collection named in WEBFLOW_PORT.md. Used by the Vite plugin (<!-- @data name -->) and
+// the collection named in docs/webflow-port.md. Used by the Vite plugin (<!-- @data name -->) and
 // by gen-pages.mjs for the case-study and journal templates.
 import { PROJECTS, SERVICES, CLIENTS, TEAM, JOURNAL, TYPES, STUDIO } from '../src/js/data.js';
 import { FLAGSHIPS, stingFigure, demoFigure } from './flagships.mjs';
