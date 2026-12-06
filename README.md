@@ -42,11 +42,11 @@ Vite 6, vanilla JavaScript (ES modules), GSAP 3 (ScrollTrigger, Flip) and Lenis.
 
 ## Performance
 
-Lighthouse 12.8, mobile, on the live home page (measured 2026-12-05):
+Lighthouse 12.8, mobile, on the live home page (measured 2026-12-06, median of three runs):
 
 | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS |
 |---|---|---|---|---|---|---|
-| 99 | 100 | 100 | 100 | 1.7 s | 60 ms | 0 |
+| 100 | 100 | 100 | 100 | 1.4 s | 20 ms | 0 |
 
 ## Run locally
 
